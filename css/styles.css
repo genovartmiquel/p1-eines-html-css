@@ -218,7 +218,7 @@ section {
   background-color: #171a16;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url("../img/celler-portada.jpg");
+    url("../img/celler-portada.jpg?as=webp&quality=80");
   background-position: center;
   background-size: cover;
   text-align: center;
