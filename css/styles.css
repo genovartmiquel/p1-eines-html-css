@@ -425,3 +425,11 @@ img {
     align-items: center;
   }
 }
+
+@media (width < 700px) {
+  .presentacio {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+      url("../img/celler-portada.jpg?as=webp&quality=80&width=690&height=460");
+  }
+}
