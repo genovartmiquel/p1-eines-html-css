@@ -254,6 +254,7 @@ section {
   color: var(--verd);
   background: #f0d79f;
   text-decoration: none;
+  transition: background-color 200ms ease;
 }
 
 .boto:hover {
@@ -432,4 +433,38 @@ img {
       linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
       url("../img/celler-portada.jpg?as=webp&quality=80&width=690&height=460");
   }
+}
+
+
+/* Animació del SVG */
+
+@keyframes entrada-icona {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .icona-celler,
+  .presentacio > .subtitol {
+    animation: entrada-icona 650ms ease-out;
+  }
+}
+
+
+/* clip-path */
+
+.graella-plats .plat > img {
+  clip-path: polygon(
+    8% 0%, 92% 0%,
+    94% 4%, 98% 4%, 98% 10%, 100% 14%,
+    100% 86%, 98% 90%, 98% 96%, 94% 96%,
+    92% 100%, 8% 100%,
+    6% 96%, 2% 96%, 2% 90%, 0% 86%,
+    0% 14%, 2% 10%, 2% 4%, 6% 4%
+  );
 }
